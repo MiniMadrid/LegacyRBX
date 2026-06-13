@@ -1,0 +1,2 @@
+# LegacyRBX
+Legacy bot
